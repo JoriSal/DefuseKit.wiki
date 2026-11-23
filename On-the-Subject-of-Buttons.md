@@ -17,7 +17,7 @@ void loop()
     btn.update();
 }
 ```
-
+> [!CAUTION]
 > Avoid pins `0-5` as they are reserved by `Module.hpp`.
 
 ### Debounce and active level
@@ -67,4 +67,5 @@ if (btn.down()) // Returns true if button is pressed.
     uint32_t pressedAt = btn.pressTime(); // Time of last press
 }
 ```
+> [!NOTE]
 > heldTime() keeps counting from the last press time, even after release until the next press.
