@@ -1,5 +1,3 @@
-# On the Subject of Buttons
-
 *It looks straightforward, just a single button waiting to be pressed. That's where the trouble bounces into view.*
 
 ## Setup
